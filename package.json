@@ -1,0 +1,14 @@
+{
+  "name": "stainedpanes",
+  "version": "0.1.0",
+  "description": "Hyper-local portal with stained glass layout — weather, news, sports, events, and more for your area",
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
